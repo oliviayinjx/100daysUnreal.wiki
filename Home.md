@@ -1,12 +1,12 @@
 [Related 100 days account](https://www.instagram.com/olivia_100days/)
-**01** **[Unreal Engine Blueprint Game Developer](https://www.notion.so/Udemy-Unreal-Engine-Blueprint-d808edab051140fe84ee2bf042d9111d)**
+**Unreal Engine Blueprint Game Developer**
 
 - Section 3: Mars Marine (3hr 39min)
 - blueprint, animation, AI
 
 **Day 5, 1.22**
 
-02 [Blueprints and Gameplay for Game Designers](https://www.notion.so/Blueprints-and-Gameplay-for-Game-Designers-536d317df7704e23a27a08f020501eba)
+Blueprints and Gameplay for Game Designers
 
 - fps module, blueprint intro, variables
 
