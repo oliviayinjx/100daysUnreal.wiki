@@ -1,4 +1,5 @@
 [Related 100 days account](https://www.instagram.com/olivia_100days/)
+
 **Unreal Engine Blueprint Game Developer**
 
 - Section 3: Mars Marine (3hr 39min)
@@ -22,8 +23,6 @@ ping pong！
 **Day 8, 1.25**
 
 Flashlight
-
-[Flashlight](https://youtu.be/mVvyHKGPSaY)
 
 **Day 9, 1.26**
 
