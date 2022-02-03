@@ -51,5 +51,7 @@ Oculus quest hand tracking 4
 **Day 15, 2.1**
 
 Spiderman web swing
+
 **Day 16, 2.2**
+
 Sidewall run
