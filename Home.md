@@ -5,7 +5,7 @@
  I attached the tutorials link I watched. For those without links are my own development.
  You could also check the daily visual outcome in my instagram. 
  
-## Blueprint Practice Part I (1.18 - 2.22)
+## Blueprint Practice Part I (1-36)
 
 **Day 1-4, 1.18-1.21** 
 
@@ -146,7 +146,7 @@ Timeline
 
 
 ## Blueprint Medium Part II
-### Max Week （2.23 - 3.5）
+### Max Week （37-47）
 
 **Day 37, 2.23**
 
@@ -193,7 +193,7 @@ Amusement park ride simulator
 Real-time interactive ride simulator
 
 
-### Arduino Week （3.6 - 3.20）
+### Arduino Week （48 - 62）
 
 **Day 48, 3.6**
 
@@ -283,7 +283,7 @@ Chain Chomp gameplay
 
 Chain Chomp 2
 
-## Sequencer (3.27-4.6)
+## Sequencer (69 - 79)
 **Day 69, 3.27**
 
 [Sequencer material gradually disappearing (Chinese tutorial)](https://www.bilibili.com/video/BV19c411h7hC?share_source=copy_web)
@@ -329,7 +329,7 @@ Camera Animation
 
 [Camera Shake](https://youtu.be/1nMKHwsXSCc)
 
-## AI Behavior Tree (4.7 - 4.23)
+## AI Behavior Tree (80 - 96)
 **Day 80, 4.7**
 
 [Part 1 The Behavior Tree](https://youtu.be/zNJEvAGiw7w)
