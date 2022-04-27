@@ -5,7 +5,7 @@
  I attached the tutorials link I watched. For those without links are my own development.
  You could also check the daily visual outcome in my instagram. 
  
-## Blueprint Practice Part I
+## Blueprint Practice Part I (1.18 - 2.22)
 
 **Day 1-4, 1.18-1.21** 
 
@@ -258,8 +258,7 @@ animation 01
 animation 02
 
 
-## Gameplay
-### Mario Odyssey (3.21-3.26)
+## Mario Odyssey (3.21-3.26)
 **Day 63, 3.21**
 
 Frog Jump
@@ -284,7 +283,7 @@ Chain Chomp gameplay
 
 Chain Chomp 2
 
-### Sequencer (3.27-4.6)
+## Sequencer (3.27-4.6)
 **Day 69, 3.27**
 
 [Sequencer material gradually disappearing (Chinese tutorial)](https://www.bilibili.com/video/BV19c411h7hC?share_source=copy_web)
