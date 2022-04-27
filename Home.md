@@ -132,6 +132,260 @@ Timeline
 
 [Cryonis](https://youtu.be/JOA_t1CWuLE)
 
+**Day 34, 2.20**
 
-## Blueprint Practice Part II
+[Math Expression Node](https://docs.unrealengine.com/4.27/en-US/RenderingAndGraphics/Materials/ExpressionReference/Math/)
+
+**Day 35, 2.21**
+
+[Cryonis Rune Part II](https://youtu.be/JOA_t1CWuLE)
+
+**Day 36, 2.22**
+
+[Convert a 3D location vector (representing the objective's location) into 2D screen coordinates](https://docs.unrealengine.com/4.27/en-US/Resources/ContentExamples/Blueprints_HUD/1_1/)
+
+
+## Blueprint Medium Part II
 ### Max Week （2.23 - 3.5）
+
+**Day 37, 2.23**
+
+Change color of the cube in Unreal by Maxmsp
+
+**Day 38, 2.24**
+
+Single, multiple hits and shape traces test
+
+**Day 39, 2.25**
+
+Change height and color of the cube in Unreal by Maxmsp (with mic audio input)
+
+**Day 40, 2.26**
+
+Timer and Handle in BP
+
+**Day 41, 2.27**
+
+max single toogle
+
+**Day 42, 2.28**
+
+receive data from unreal to max
+
+**Day 43, 3.1**
+
+voice to change height
+
+**Day 44, 3.2**
+
+keep on amusement part
+
+**Day 45, 3.3**
+
+Play with sequencer
+
+**Day 46, 3.4**
+
+Amusement park ride simulator
+
+**Day 47, 3.5**
+
+Real-time interactive ride simulator
+
+
+### Arduino Week （3.6 - 3.20）
+
+**Day 48, 3.6**
+
+Detecting distance to influence light condition in Unreal
+
+**Day 49, 3.7**
+
+Detecting distance to change object height
+
+**Day 50, 3.8**
+
+Go WIFI! from photoresistor to Unreal material
+
+**Day 51, 3.9**
+
+From heartbeat sensor to Unreal Material
+
+**Day 52, 3.10**
+
+Television
+
+**Day 53, 3.11**
+
+clock
+
+**Day 54, 3.12**
+
+egg
+
+thermistor and play animation, send from game controller to develop
+
+**Day 55, 3.13**
+
+review
+
+**Day 56, 3.14**
+
+review
+
+**Day 57, 3.15**
+
+pin will
+
+**Day 58, 3.16**
+
+candle
+
+**Day 59, 3.17**
+
+flowers
+
+**Day 60, 3.18**
+
+jellyfish
+
+**Day 61, 3.19**
+
+animation 01
+
+**Day 62, 3.20**
+
+animation 02
+
+
+## Gameplay
+### Mario Odyssey (3.21-3.26)
+**Day 63, 3.21**
+
+Frog Jump
+
+**Day 64, 3.22**
+
+Frog Jump Level Blockout
+
+**Day 65, 3.23**
+
+[Cable Component and Physics Constraints](https://youtu.be/BT0jFArPtGM)
+
+**Day 66, 3.24**
+
+collision (continue cable)
+
+**Day 67, 3.25**
+
+Chain Chomp gameplay
+
+**Day 68, 3.26**
+
+Chain Chomp 2
+
+### Sequencer (3.27-4.6)
+**Day 69, 3.27**
+
+[Sequencer material gradually disappearing (Chinese tutorial)](https://www.bilibili.com/video/BV19c411h7hC?share_source=copy_web)
+
+**Day 70, 3.28**
+
+[Sequencer destruction animation  (Chinese tutorial)](https://www.bilibili.com/video/BV1fE411K7ht?share_source=copy_web)
+
+**Day 71, 3.29**
+
+[Camera Rig](https://youtu.be/1gol7Y9QyJU)
+
+**Day 72, 3.30**
+
+[Animate Light](https://docs.unrealengine.com/4.27/en-US/AnimatingObjects/Sequencer/QuickStart/Lights/)
+
+**Day 73, 3.31**
+
+Camera Animation
+
+**Day 74, 4.1**
+
+[Gameplay triggers cutscene](https://docs.unrealengine.com/4.27/en-US/AnimatingObjects/Sequencer/HowTo/TriggeringSequences/)
+
+**Day 75, 4.2**
+
+[Gameplay Anim Blending](https://docs.unrealengine.com/4.27/en-US/AnimatingObjects/Sequencer/HowTo/GameplayAnimBlending/)
+
+**Day 76, 4.3**
+
+[Actor Sequence](https://docs.unrealengine.com/4.27/en-US/AnimatingObjects/Sequencer/Overview/ActorSequence/)
+
+**Day 77, 4.4**
+
+[Event Track (trigger and repeater)](https://docs.unrealengine.com/4.27/en-US/AnimatingObjects/Sequencer/Overview/Tracks/EventTrackOverview/)
+
+
+**Day 78, 4.5**
+
+[Spawnables and Possessables](https://docs.unrealengine.com/4.27/en-US/AnimatingObjects/Sequencer/Overview/SpawnablesPossessables/)
+
+**Day 79, 4.6**
+
+[Camera Shake](https://youtu.be/1nMKHwsXSCc)
+
+## AI Behavior Tree (4.7 - 4.23)
+**Day 80, 4.7**
+
+[Part 1 The Behavior Tree](https://youtu.be/zNJEvAGiw7w)
+
+**Day 81, 4.8**
+
+[Part 2 AI Perception](https://youtu.be/X5l0u7M-ILo)
+
+**Day 82, 4.9**
+
+[Part 3 Chasing the Player](https://youtu.be/VPHKMawXlkA)
+
+**Day 83, 4.10**
+
+[Part 4 Patrolling NPC](https://youtu.be/eLI6TOXaG5k)
+
+**Day 84, 4.11**
+
+[Part 5 Patrolling NPC Continued](https://youtu.be/bZPcWjyW9Ro)
+
+**Day 85, 4.12**
+
+[Part 6 Guard AI](https://youtu.be/roXx6CI3hzc)
+
+[Part 7 Guards Searching](https://youtu.be/vRmewrVVQg4)
+
+**Day 86, 4.13**
+
+[Water](https://docs.unrealengine.com/4.27/en-US/BuildingWorlds/Water/)
+
+**Day 87, 4.14**
+
+[Part 8 Melee Attacks (Animation)](https://youtu.be/3w564ZX5sb4)
+
+**Day 88, 4.15**
+
+[Part 9 Melee Attacks (Behaviour)](https://youtu.be/HuH3MTWGDNk)
+
+**Day 89, 4.16**
+
+[Part 10 Hearing Perception](https://youtu.be/sbV7MT1nn28)
+
+**Day 90, 4.17**
+
+[Amusement park, Searching metal function, using ray cast]
+
+**Day 91, 4.18**
+
+[Part 11 Damage Sensing](https://youtu.be/g8rz7aZyDMs)
+
+**Day 92, 4.19**
+
+polaroid function
+
+**Day 93, 4.20**
+
+[Part 12 Nav Link Proxy](https://youtu.be/ECys4U2fOKs)
+
