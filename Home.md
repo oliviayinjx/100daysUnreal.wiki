@@ -5,7 +5,7 @@
  I attached the tutorials link I watched. For those without links are my own development.
  You could also check the daily visual outcome in my instagram. 
  
-## Blueprint Practice Part I (1-36)
+## Blueprint Practice Part I (1 - 36)
 
 **Day 1-4, 1.18-1.21** 
 
@@ -146,7 +146,7 @@ Timeline
 
 
 ## Blueprint Medium Part II
-### Max Week （37-47）
+### Max Week （37 - 47）
 
 **Day 37, 2.23**
 
@@ -258,7 +258,7 @@ animation 01
 animation 02
 
 
-## Mario Odyssey (3.21-3.26)
+## Mario Odyssey (63 - 68)
 **Day 63, 3.21**
 
 Frog Jump
