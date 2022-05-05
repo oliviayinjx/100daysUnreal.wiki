@@ -388,3 +388,37 @@ polaroid function
 
 [Part 12 Nav Link Proxy](https://youtu.be/ECys4U2fOKs)
 
+**Day 94, 4.21**
+
+AI EQS Part 1 - Introduction & Finding the Player
+
+[https://youtu.be/kL0m0jOudQY](https://youtu.be/kL0m0jOudQY)
+
+**Day 95, 4.22**
+
+AI EQS Part 2 - Hiding from the Player
+
+[https://youtu.be/lMx2JKY8HnM](https://youtu.be/lMx2JKY8HnM)
+
+## Project development
+
+**Day 96, 4.23**
+
+VR Picture, zoom in
+
+**Day 97, 4.24**
+
+Photo wall
+
+**Day 98, 4.25**
+
+Watering flower
+
+**Day 99, 4.26**
+
+Phone call
+
+**Day 100, 4.27**
+
+UE5 and click material
+
