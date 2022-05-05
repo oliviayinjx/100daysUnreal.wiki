@@ -329,7 +329,7 @@ Camera Animation
 
 [Camera Shake](https://youtu.be/1nMKHwsXSCc)
 
-## AI Behavior Tree (80 - 96)
+## AI Behavior Tree (80 - 95)
 **Day 80, 4.7**
 
 [Part 1 The Behavior Tree](https://youtu.be/zNJEvAGiw7w)
@@ -400,7 +400,7 @@ AI EQS Part 2 - Hiding from the Player
 
 [https://youtu.be/lMx2JKY8HnM](https://youtu.be/lMx2JKY8HnM)
 
-## Project development
+## Project development (96 - 100)
 
 **Day 96, 4.23**
 
