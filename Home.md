@@ -9,7 +9,7 @@
 
 **Day 1-4, 1.18-1.21** 
 
-**01** **Unreal Engine Blueprint Game Developer**
+**01** **Unreal Engine Blueprint Game Developer (UDEMY course)**
 
 - Section 3: Mars Marine (3hr 39min)
 - blueprint, animation, AI
