@@ -9,7 +9,8 @@
 
 **Day 1-4, 1.18-1.21** 
 
-**01** **Unreal Engine Blueprint Game Developer (UDEMY course)** (https://www.udemy.com/share/101Xs63@TPwd7KMLGylqQwVSOZwvLBXy13NMI-tOnBCm_hVn3_u6xlmsMwZ9Zxp-OyMG4Rum/)
+**01** **Unreal Engine Blueprint Game Developer (UDEMY course)** 
+[Unreal Engine Blueprint Game Developer](https://www.udemy.com/course/unrealblueprint/)
 It is a tutorial on Unreal 4, which might be outdated
 
 - Section 3: Mars Marine (3hr 39min)
