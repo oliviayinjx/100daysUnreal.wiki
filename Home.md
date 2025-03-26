@@ -9,7 +9,8 @@
 
 **Day 1-4, 1.18-1.21** 
 
-**01** **Unreal Engine Blueprint Game Developer (UDEMY course)**
+**01** **Unreal Engine Blueprint Game Developer (UDEMY course)** (https://www.udemy.com/share/101Xs63@TPwd7KMLGylqQwVSOZwvLBXy13NMI-tOnBCm_hVn3_u6xlmsMwZ9Zxp-OyMG4Rum/)
+It is a tutorial on Unreal 4, which might be outdated
 
 - Section 3: Mars Marine (3hr 39min)
 - blueprint, animation, AI
@@ -18,7 +19,7 @@
 
 **02 Blueprints and Gameplay for Game Designers**
 
-- fps module, blueprint inttro, variables
+- fps module, blueprint intro, variables
 
 **Day 6, 1.23**
 
@@ -42,23 +43,23 @@ Bowling balls
 
 **Day 11, 1.28**
 
-[Oculus quest hand tracking 1&2](https://youtu.be/sSdpPtlEk20)
+[Oculus Quest hand tracking 1&2](https://youtu.be/sSdpPtlEk20)
 
 **Day 12, 1.29**
 
-[Oculus quest hand tracking 1&2](https://youtu.be/sSdpPtlEk20)
+[Oculus Quest hand tracking 1&2](https://youtu.be/sSdpPtlEk20)
 
 **Day 13, 1.30**
 
-[Oculus quest hand tracking 3](https://youtu.be/sSdpPtlEk20)
+[Oculus Quest hand tracking 3](https://youtu.be/sSdpPtlEk20)
 
 **Day 14, 1.31**
 
-[Oculus quest hand tracking 4](https://youtu.be/sSdpPtlEk20)
+[Oculus Quest hand tracking 4](https://youtu.be/sSdpPtlEk20)
 
 **Day 15, 2.1**
 
-[Spider man web swing](https://youtu.be/8oc4ZCNJ9wM)
+[Spider-Man web swing](https://youtu.be/8oc4ZCNJ9wM)
 
 **Day 16, 2.2**
 
@@ -94,7 +95,7 @@ Timeline
 
 **Day 24, 2.10**
 
-23 light
+23 light - HBD To Me
 
 **Day 25, 2.11**
 
@@ -150,11 +151,11 @@ Timeline
 
 **Day 37, 2.23**
 
-Change color of the cube in Unreal by Maxmsp
+Change the color of the cube in Unreal by Maxmsp
 
 **Day 38, 2.24**
 
-Single, multiple hits and shape traces test
+Single, multiple hits, and shape traces test
 
 **Day 39, 2.25**
 
@@ -166,11 +167,11 @@ Timer and Handle in BP
 
 **Day 41, 2.27**
 
-max single toogle
+max single toggle
 
 **Day 42, 2.28**
 
-receive data from unreal to max
+Receive data from Unreal to Maxmsp
 
 **Day 43, 3.1**
 
@@ -178,11 +179,11 @@ voice to change height
 
 **Day 44, 3.2**
 
-keep on amusement part
+Keep on the amusement park class
 
 **Day 45, 3.3**
 
-Play with sequencer
+Play with the sequencer
 
 **Day 46, 3.4**
 
@@ -201,7 +202,7 @@ Detecting distance to influence light condition in Unreal
 
 **Day 49, 3.7**
 
-Detecting distance to change object height
+Detecting distance to change the object height
 
 **Day 50, 3.8**
 
@@ -209,7 +210,7 @@ Go WIFI! from photoresistor to Unreal material
 
 **Day 51, 3.9**
 
-From heartbeat sensor to Unreal Material
+From the heartbeat sensor to Unreal Material
 
 **Day 52, 3.10**
 
@@ -223,7 +224,7 @@ clock
 
 egg
 
-thermistor and play animation, send from game controller to develop
+thermistor and play animation, send from the game controller to develop
 
 **Day 55, 3.13**
 
